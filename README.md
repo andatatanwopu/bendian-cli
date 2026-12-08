@@ -11,3 +11,5 @@ The command above prints:
 ```text
 0x78563412
 ```
+
+Exit code 2 means the input was rejected. The CLI accepts `le`/`little` and `be`/`big` as direction names.
